@@ -1,0 +1,17 @@
+{
+  "name": "uni-page-builder",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Production-grade page builder foundation",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run -w @uni-page-builder/core build && npm run -w @uni-page-builder/renderer-react build",
+    "typecheck": "npm run -w @uni-page-builder/core typecheck && npm run -w @uni-page-builder/core build && npm run -w @uni-page-builder/renderer-react typecheck",
+    "clean": "npm run -ws clean"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
