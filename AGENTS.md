@@ -28,3 +28,4 @@ All commands are defined in the root `package.json`:
 - **ESM + Bundler moduleResolution**: The compiled `.js` files use extensionless imports (e.g., `"./schema/types"` not `"./schema/types.js"`). Running compiled output directly with `node` will fail with `ERR_MODULE_NOT_FOUND`. Use `npx tsx` to execute `.ts`/`.mjs` files that import from these packages.
 - **No test framework yet**: There are no automated tests or test runner configured. Verification is done via `npm run typecheck` and `npm run build`.
 - **No lint/format tooling configured**: No ESLint/Prettier is set up in this repo.
+- **Demo app**: `packages/demo` is a Vite + React app that renders the page builder in the browser. Run `npm run -w @uni-page-builder/demo dev` from the repo root (or `npx vite` from `packages/demo/`). It starts on port 5173. Build core + renderer first (`npm run build`) before running the demo.
